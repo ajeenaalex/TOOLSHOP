@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-01T14:14:59 IST" name="Default suite" finished-at="2025-12-01T14:15:09 IST" duration-ms="10911">
+    <groups>
+    </groups>
+    <test started-at="2025-12-01T14:14:59 IST" name="Default test" finished-at="2025-12-01T14:15:09 IST" duration-ms="10911">
+      <class name="toolshop.testpkg.ToolsSigninTest">
+        <test-method is-config="true" signature="BrowserLaunch()[pri:0, instance:toolshop.testpkg.ToolsSigninTest@7c6908d7]" started-at="2025-12-01T14:14:59 IST" name="BrowserLaunch" finished-at="2025-12-01T14:15:05 IST" duration-ms="6936" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BrowserLaunch -->
+        <test-method signature="SigninVerify()[pri:0, instance:toolshop.testpkg.ToolsSigninTest@7c6908d7]" started-at="2025-12-01T14:15:06 IST" name="SigninVerify" finished-at="2025-12-01T14:15:08 IST" duration-ms="2803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SigninVerify -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:toolshop.testpkg.ToolsSigninTest@7c6908d7]" started-at="2025-12-01T14:15:08 IST" name="browserclose" finished-at="2025-12-01T14:15:08 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=SigninVerify status=SUCCESS method=ToolsSigninTest.SigninVerify()[pri:0, instance:toolshop.testpkg.ToolsSigninTest@7c6908d7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:toolshop.testpkg.ToolsSigninTest@7c6908d7]" started-at="2025-12-01T14:15:08 IST" name="teardown" finished-at="2025-12-01T14:15:09 IST" duration-ms="1067" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- toolshop.testpkg.ToolsSigninTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
